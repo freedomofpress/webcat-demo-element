@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunkelement_web=self.webpackChunkelement_web||[]).push([[2352],{"../../node_modules/.pnpm/matrix-js-sdk@45.2.0/node_modules/matrix-js-sdk/src/types.ts"(e,s,c){c.d(s,{V:()=>o});let o=function(e){return e.Sas="m.sas.v1",e.ShowQrCode="m.qr_code.show.v1",e.ScanQrCode="m.qr_code.scan.v1",e.Reciprocate="m.reciprocate.v1",e}({})}}]);
+//# sourceMappingURL=2352.js.map
