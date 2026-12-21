@@ -1,0 +1,2 @@
+"use strict";(Array.isArray(self.webpackChunkelement_web)?self.webpackChunkelement_web:self.webpackChunkelement_web=[]).push([[7706],{67706(e,t,s){async function r(){throw Error("This build uses the client of its host, which does the crypto")}async function h(){throw Error("This build uses the client of its host, which does the crypto")}s.r(t),s.d(t,{initRustCrypto:()=>r,preloadRustCrypto:()=>h})}}]);
+//# sourceMappingURL=7706.js.map

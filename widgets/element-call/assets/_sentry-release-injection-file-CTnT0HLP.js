@@ -1,0 +1,2 @@
+try{let t=typeof window<`u`?window:e===void 0?typeof globalThis<`u`?globalThis:typeof self<`u`?self:{}:e,n=new t.Error().stack;n&&(t._sentryDebugIds=t._sentryDebugIds||{},t._sentryDebugIds[n]=`f5f89577-9491-4113-b526-f9433766c43b`,t._sentryDebugIdIdentifier=`sentry-dbid-f5f89577-9491-4113-b526-f9433766c43b`)}catch{}var e=globalThis||self;{let t=typeof window<`u`?window:e===void 0?typeof globalThis<`u`?globalThis:typeof self<`u`?self:{}:e;t.SENTRY_RELEASE={id:`embedded-v0.30.2`}}export{e as t};
+//# sourceMappingURL=_sentry-release-injection-file-CTnT0HLP.js.map
