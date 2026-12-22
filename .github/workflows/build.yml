@@ -19,7 +19,7 @@ jobs:
         id: element
         run: |
           set -euo pipefail
-          TAG="$(curl -fsSL https://api.github.com/repos/element-hq/element-web/releases/latest | jq -r .tag_name)"
+          TAG="$(gh api repos/element-hq/element-web/releases/latest --jq .tag_name)"
           echo "tag=$TAG" >> "$GITHUB_OUTPUT"
           if gh release view "$TAG" >/dev/null 2>&1; then
             echo "$TAG is released already"
