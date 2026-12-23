@@ -47,10 +47,10 @@ jobs:
 
       - name: Install webcat-cli
         if: steps.element.outputs.done != 'true'
-        run: npm install -g @freedomofpress/webcat-cli@1.0
+        run: npm install -g @freedomofpress/webcat-cli@1
 
-      # Inherits the history from the archive of the release the site serves, signs the manifest in Rekor v2 with a
-      # TSA timestamp, writes the well-known files and the archive. _headers is read by Cloudflare, never served.
+      # Inherits the history from the served release's archive, signs, writes .well-known/webcat and the archive.
+      # _headers is read by Cloudflare, never served.
       - name: Release
         if: steps.element.outputs.done != 'true'
         run: webcat release --type sigstore --exclude _headers
